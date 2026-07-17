@@ -32,7 +32,20 @@ Players connect directly using **TCP (TcpListener / TcpClient)** and try to gues
 
 ## Screenshots
 
-*(Add screenshots here later.)*
+### Main Menu
+![alt text for the image](Screenshots/Screenshot_1.png)
+
+### Game
+<table>
+  <tr>
+    <td><img src="Screenshots/Screenshot_2.png" width="300"/></td>
+    <td><img src="Screenshots/Screenshot_3.png" width="300"/></td>
+    <td><img src="Screenshots/Screenshot_4.png" width="300"/></td>
+    <td><img src="Screenshots/Screenshot_5.png" width="300"/></td>
+    <td><img src="Screenshots/Screenshot_6.png" width="300"/></td>
+  </tr>
+</table>
+
 
 ## Future Improvements
 
