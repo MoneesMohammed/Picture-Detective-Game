@@ -40,3 +40,21 @@ Players connect directly using **TCP (TcpListener / TcpClient)** and try to gues
 - Better Game Synchronization
 - Sound Effects
 - Online Matchmaking
+
+## Requirements
+
+To play online, both players must be connected to the same network.
+
+You can connect by:
+
+- Local Network (LAN)
+- Radmin VPN (Recommended)
+
+## How to Play
+
+1. Install Radmin VPN.
+2. Join the same Radmin VPN network.
+3. One player clicks **Create Host**.
+4. Share the displayed IP address with your friend.
+5. The second player enters the Host IP and clicks **Join**.
+6. Enjoy the game!
